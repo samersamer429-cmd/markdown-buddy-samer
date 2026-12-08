@@ -1,4 +1,4 @@
-AI Assistance Declaration: ChatGPT (GPT-6.2), December 7, 2026, drafted the documentation and illustrative code. See AI_Appendix.md for request details. Student verification has not been performed.
+AI Assistance Declaration: ChatGPT (GPT-6.2), December 7, 2026, drafted the documentation and illustrative code. See AI_Appendix.md for request details. Student verification completed on December 7, 2026.
 
 # Synthetic Sales Analysis
 
